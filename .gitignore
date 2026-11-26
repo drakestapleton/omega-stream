@@ -1,0 +1,9 @@
+build/
+*.o
+*.so
+*.so.*
+*.a
+*.bin
+*.frame
+omega-stream
+test_stream_parity

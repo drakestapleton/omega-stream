@@ -1,4 +1,4 @@
-/* SPDX-License-Identifier: Apache-2.0
+/* SPDX-License-Identifier: MIT
  * adapter/obs/obs_omega_plugin.c
  *
  * Thin drop-in ABI v2 shared-library adapter (`libobs_omega.so`).

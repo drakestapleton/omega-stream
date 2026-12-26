@@ -1,5 +1,5 @@
 #!/bin/sh
-# SPDX-License-Identifier: Apache-2.0
+# SPDX-License-Identifier: MIT
 # gate.sh: Fail-closed verification gate for drakestapleton/omega-stream.
 # Auto-detects host arch (x86_64 vs aarch64), verifies pinned omc SHA-256 against
 # OMEGA_CORE.lock, proves 2x deterministic compilation for BOTH AArch64 and

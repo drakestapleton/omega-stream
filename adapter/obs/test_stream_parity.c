@@ -1,4 +1,4 @@
-/* SPDX-License-Identifier: Apache-2.0
+/* SPDX-License-Identifier: MIT
  * adapter/obs/test_stream_parity.c
  *
  * Native C verification harness for `libobs_omega.so` + ABI v2 `om/stream_unit.om`.

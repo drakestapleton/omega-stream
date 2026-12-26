@@ -1,5 +1,5 @@
 #!/bin/sh
-# SPDX-License-Identifier: Apache-2.0
+# SPDX-License-Identifier: MIT
 # adapter/ffmpeg/omega-yt-render.sh
 #
 # Zero-bloat creator render & streaming command generator powered by `omega-stream`.

@@ -1,4 +1,4 @@
-/* SPDX-License-Identifier: Apache-2.0
+/* SPDX-License-Identifier: MIT
  * adapter/obs/obs_omega_plugin.h
  *
  * Thin drop-in OBS / FFmpeg / GStreamer / VA-API / NVENC C ABI v2 wrapper
